@@ -57,3 +57,6 @@ MyApp/
 - `import Playgrounds` removed — was an artifact of the initial template
 - RoomPlan does NOT need a special entitlement
 - Simulator: `RoomCaptureSession.isSupported` returns `false` → shows mock room alert
+
+- ## Core
+- I want to make an app to help me design my office. it should be on iphone and utilize the sensors and use of mesauremnt that the measure app uses so that i can just do a 360 in a room and it understands the dimensions and feel (though i can also add the actual dimensions to help it visualize. and then the ai infers things like windows and closet doors based on what i mention. and then its able to pull from sources i want like pottery barn, west elm, others etc. and then it should link to other AIs via mcp so in a chat like this if i'm talking about something it can send to the app so i can visualize it and vice versa where i can send something i like that i see in the app and talk about it. and i should be able to add my own reference photos that it looks at very loosely, and i should be able to easily look at things through a 3d visualizer from my computer to show off and then it should save different layouts i can look through, and use AR to keep it in the same place when i load it up each time. does this make sense? am i missing anything?
